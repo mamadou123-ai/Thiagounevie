@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-thiago-orange: #D35400;
+  --color-thiago-bleu: #0f07fc;
+  --color-thiago-bg: #FDF2E9;
+  --color-thiago-dark: #6E2C00;
+  --color-thiago-white: #ffffff;
+
+}
+
+/* Style de base pour éviter que le texte soit collé */
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
